@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="box">
+    <h2>Guess The Number</h2>
+    <h4>Secret Number: 1 - 100</h4>
+    <h4>Attempts Left: <span id="attempts">3</span></h4>
+
+    <input type="number" id="guess" placeholder="Enter number">
+    <br>
+
+    <button class="guess" onclick="checkGuess()">Guess</button>
+    <button class="reset" onclick="resetGame()">Reset</button>
+
+    <p id="message"></p>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
